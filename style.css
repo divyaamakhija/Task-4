@@ -1,0 +1,57 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    width:100vw;
+    height:100vh;
+
+    background-color:#f2f2f2;
+
+    padding-top:10vh;
+    padding-bottom:10vh;
+    padding-left:25vw;
+    padding-right:25vw;
+}
+
+/* Main Box */
+
+.card{
+    width:50vw;
+    height:80vh;
+
+    border:2px solid black;
+}
+
+/* Image */
+
+.card img{
+    width:100%;
+    height:65vh;
+
+    display:block;
+}
+
+/* Button */
+
+.card button{
+    width:100%;
+    height:15vh;
+
+    border:none;
+
+    font-size:2vw;
+    font-family:Arial, sans-serif;
+
+    color:white;
+
+    background:linear-gradient(
+        to right,
+        orange,
+        limegreen
+    );
+
+    cursor:pointer;
+}
